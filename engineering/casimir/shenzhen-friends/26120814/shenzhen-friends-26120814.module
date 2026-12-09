@@ -1,0 +1,184 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "engineering.casimir",
+    "module": "shenzhen-friends",
+    "version": "26120814",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.compose",
+          "module": "compose-bom",
+          "version": {
+            "requires": "2025.10.01"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          },
+          "endorseStrictVersions": true
+        },
+        {
+          "group": "androidx.compose.ui",
+          "module": "ui"
+        },
+        {
+          "group": "androidx.compose.material3",
+          "module": "material3"
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "shenzhen-friends-26120814.aar",
+          "url": "shenzhen-friends-26120814.aar",
+          "size": 11347243,
+          "sha512": "37659766b2a777e9222ef40f810df88c6d9521ab75db91e47592f4394f0e28c9737bd1d015e01b0524ef3cb85fbcc695a39d9f592511e239b778588a694aebf7",
+          "sha256": "1e59969954704dafa406b4543c2deae7ab6b170539215b2b83a6f76d520ca487",
+          "sha1": "a18208157130ff9b98f7a4d7dafabd834f1ebe08",
+          "md5": "e2565a32fcf9fa68a40803b49a7d2cdc"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.compose.foundation",
+          "module": "foundation"
+        },
+        {
+          "group": "androidx.compose.material",
+          "module": "material-icons-core"
+        },
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.17.0"
+          }
+        },
+        {
+          "group": "androidx.activity",
+          "module": "activity-compose",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "io.coil-kt.coil3",
+          "module": "coil-compose",
+          "version": {
+            "requires": "3.3.0"
+          }
+        },
+        {
+          "group": "io.coil-kt.coil3",
+          "module": "coil-svg",
+          "version": {
+            "requires": "3.3.0"
+          }
+        },
+        {
+          "group": "androidx.compose",
+          "module": "compose-bom",
+          "version": {
+            "requires": "2025.10.01"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          },
+          "endorseStrictVersions": true
+        },
+        {
+          "group": "androidx.compose.ui",
+          "module": "ui"
+        },
+        {
+          "group": "androidx.compose.material3",
+          "module": "material3"
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "shenzhen-friends-26120814.aar",
+          "url": "shenzhen-friends-26120814.aar",
+          "size": 11347243,
+          "sha512": "37659766b2a777e9222ef40f810df88c6d9521ab75db91e47592f4394f0e28c9737bd1d015e01b0524ef3cb85fbcc695a39d9f592511e239b778588a694aebf7",
+          "sha256": "1e59969954704dafa406b4543c2deae7ab6b170539215b2b83a6f76d520ca487",
+          "sha1": "a18208157130ff9b98f7a4d7dafabd834f1ebe08",
+          "md5": "e2565a32fcf9fa68a40803b49a7d2cdc"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "shenzhen-friends-26120814-sources.jar",
+          "url": "shenzhen-friends-26120814-sources.jar",
+          "size": 146954,
+          "sha512": "aae65fe96cc3d3d9cad86de0574944225d6ff91d8d597f78144317710ae1b9d9a75a9739b61a4034dc7539475d24fa55b3654784ae5727bcf879c6357c6848cc",
+          "sha256": "a5d20d45ee0ff6c607ad45509b3438e3ee2d8a89534151527fc93c1b08ba637e",
+          "sha1": "a056e40931d2a6bc4bf4f85896b7b0c4d0a06c32",
+          "md5": "37b8f28588509df38978945161b9125d"
+        }
+      ]
+    }
+  ]
+}
